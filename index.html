@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Organization Chart</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1 id="chart-title">
+      <span id="title-display">Organization Chart</span>
+      <input id="title-input" type="text" value="Organization Chart" />
+    </h1>
+    <div id="header-actions">
+      <div class="theme-wrap">
+        <button id="theme-btn" title="Customize colors">Colors</button>
+        <div id="theme-panel">
+          <p class="theme-panel-heading">Theme Colors</p>
+          <div class="theme-row">
+            <label for="color-header">Header</label>
+            <input type="color" id="color-header" value="#ffffff" />
+          </div>
+          <div class="theme-row">
+            <label for="color-header-text">Header text</label>
+            <input type="color" id="color-header-text" value="#111827" />
+          </div>
+          <div class="theme-row">
+            <label for="color-bg">Background</label>
+            <input type="color" id="color-bg" value="#f3f4f6" />
+          </div>
+          <div class="theme-row">
+            <label for="color-card">Cards</label>
+            <input type="color" id="color-card" value="#ffffff" />
+          </div>
+          <button id="reset-colors-btn">Reset colors</button>
+        </div>
+      </div>
+      <button id="reset-btn" title="Reset to default data">Reset Chart</button>
+    </div>
+  </header>
+  <div id="app"></div>
+  <script src="script.js"></script>
+</body>
+</html>
