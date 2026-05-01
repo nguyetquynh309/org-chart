@@ -520,7 +520,8 @@ textarea.edit-input { resize: vertical; min-height: 54px; }
 #signin-cancel:hover { background: #f3f4f6; }
 
 /* ── View-only mode (body without .can-edit) ── */
-body:not(.can-edit) #reset-btn { display: none; }
+body:not(.can-edit) #reset-btn  { display: none; }
+body:not(.can-edit) .theme-wrap { display: none; }
 
 body:not(.can-edit) .display-value {
   cursor: default;
