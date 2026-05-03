@@ -8,7 +8,16 @@ import { getAuth, signInWithEmailAndPassword, signOut, onAuthStateChanged }
   from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js';
 import { getFirestore, doc, getDoc, setDoc, onSnapshot }
   from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js';
-import { FIREBASE_CONFIG } from './config.js';
+
+const FIREBASE_CONFIG = {
+  apiKey:            'AIzaSyCcEIanSNOOlUWoFz5U9kSGXekgRhVVBoo',
+  authDomain:        'org-chart-77338.firebaseapp.com',
+  projectId:         'org-chart-77338',
+  storageBucket:     'org-chart-77338.firebasestorage.app',
+  messagingSenderId: '241824677253',
+  appId:             '1:241824677253:web:f12cc8c18f3535b52a18ec',
+  measurementId:     'G-ZYG3241BZC'
+};
 
 const fbApp     = initializeApp(FIREBASE_CONFIG);
 const auth      = getAuth(fbApp);
